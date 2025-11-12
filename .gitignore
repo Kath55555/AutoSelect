@@ -1,0 +1,19 @@
+# Entorno virtual (no subir)
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Archivos y carpetas temporales
+*.xlsx
+*.csv
+*.log
+
+# Carpetas del proyecto que no deben subirse
+cv_inbox/
+cv_processed/
+reports/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
